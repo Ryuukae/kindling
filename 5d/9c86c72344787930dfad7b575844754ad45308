@@ -1,0 +1,20 @@
+.gitignore
+  h_1dc430614960c3 41-42,45
+src/Kindling.Web/Properties/launchSettings.json
+  h_1dc430614960c3 1-13
+src/Kindling.Web/appsettings.Development.json
+  h_1dc430614960c3 1-5
+src/Kindling.Web/appsettings.json
+  h_1dc430614960c3 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5d9c86c72344787930dfad7b575844754ad45308",
+  "prompts": {},
+  "humans": {
+    "h_1dc430614960c3": {
+      "author": "Ryuukae <ryuukae.dev@gmail.com>"
+    }
+  }
+}

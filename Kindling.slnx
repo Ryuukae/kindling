@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/Kindling.Domain/Kindling.Domain.csproj" />
+  <Project Path="src/Kindling.Application/Kindling.Application.csproj" />
+  <Project Path="src/Kindling.Infrastructure/Kindling.Infrastructure.csproj" />
+  <Project Path="src/Kindling.Web/Kindling.Web.csproj" />
+</Solution>

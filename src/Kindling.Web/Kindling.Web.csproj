@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\Kindling.Application\Kindling.Application.csproj" />
+    <ProjectReference Include="..\Kindling.Infrastructure\Kindling.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,38 @@
+################################
+# Ignore Everything by Default
+#-------------------------
+*
+############
+# Allow...
+#-----
+
+
+### Directories ###
+
+# Allow traversal strictly inside src/
+!src/
+!src/**
+
+
+### Files ###
+
+# Project & Config Files
+!.gitignore
+!.editorconfig
+!Directory.Build.props
+!Directory.Packages.props
+!Kindling.slnx
+
+# Allow project, code, and web asset files inside src/
+!src/**/*.csproj
+!src/**/*.cs
+!src/**/*.cshtml
+!src/**/*.css
+!src/**/*.js
+
+
+
+
+
+
+

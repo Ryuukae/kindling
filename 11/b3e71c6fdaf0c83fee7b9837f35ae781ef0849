@@ -1,0 +1,20 @@
+.editorconfig
+  h_1dc430614960c3 12-14,16
+.gitattributes
+  h_1dc430614960c3 1-14
+.gitignore
+  h_1dc430614960c3 11,13,19,21-22,27,34-37,39,41-43
+global.json
+  h_1dc430614960c3 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "11b3e71c6fdaf0c83fee7b9837f35ae781ef0849",
+  "prompts": {},
+  "humans": {
+    "h_1dc430614960c3": {
+      "author": "Ryuukae <ryuukae.dev@gmail.com>"
+    }
+  }
+}

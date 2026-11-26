@@ -38,8 +38,10 @@
 
 ### Ignored ###
 
-# Build output and runtime storage (user accounts, vaults); must stay last
+# Build output, dev runtime storage, and any stray production
+# storage folder under src/; must stay last
 artifacts/
 runtime/
+src/**/App_Data/
 
 

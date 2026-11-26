@@ -6,33 +6,40 @@
 # Allow...
 #-----
 
-
 ### Directories ###
 
-# Allow traversal strictly inside src/
+# Allow traversal into src/ and its subdirectories
 !src/
-!src/**
-
+!src/**/
 
 ### Files ###
 
 # Project & Config Files
 !.gitignore
+!.gitattributes
 !.editorconfig
+!global.json
+!README.md
 !Directory.Build.props
 !Directory.Packages.props
 !Kindling.slnx
 
-# Allow project, code, and web asset files inside src/
+# Source Files
 !src/**/*.csproj
 !src/**/*.cs
 !src/**/*.cshtml
 !src/**/*.css
 !src/**/*.js
 
+# Web Host Config
+!src/**/appsettings.json
+!src/**/appsettings.Development.json
+!src/**/Properties/launchSettings.json
 
+### Ignored ###
 
-
-
+# Build output and runtime storage (user accounts, vaults); must stay last
+artifacts/
+runtime/
 
 

@@ -1,0 +1,14 @@
+# Store and check out every text file as LF, whatever core.autocrlf says.
+* text=auto eol=lf
+
+# Better headers in C# diffs.
+*.cs diff=csharp
+
+# Binary assets: never normalize or text-diff.
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary

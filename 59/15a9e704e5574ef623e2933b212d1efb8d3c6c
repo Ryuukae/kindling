@@ -1,0 +1,16 @@
+src/Kindling.Domain/Primitives/AggregateRoot.cs
+  h_1dc430614960c3 1-41
+src/Kindling.Domain/Primitives/Entity.cs
+  h_1dc430614960c3 1-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5915a9e704e5574ef623e2933b212d1efb8d3c6c",
+  "prompts": {},
+  "humans": {
+    "h_1dc430614960c3": {
+      "author": "Ryuukae <ryuukae.dev@gmail.com>"
+    }
+  }
+}
